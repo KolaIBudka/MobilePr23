@@ -1,0 +1,13 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.pr23budarnyjpr23_102" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+    </style>
+
+    <style name="Theme.Pr23BudarnyjPr23102" parent="Base.Theme.Pr23BudarnyjPr23102" />
+
+    <style name="Theme.App.Splash" parent="Theme.Pr23BudarnyjPr23102">
+        <item name="android:windowBackground">@drawable/splash_background</item>
+        <item name="android:windowFullscreen">true</item>
+    </style>
+</resources>
